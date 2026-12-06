@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hydro-Flow: Twin-Tower Cascade</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#0f1418;color:#e8eef2;overflow:hidden}
+  #panel{position:absolute;top:0;left:0;width:360px;height:100vh;overflow:auto;background:#141b21;padding:18px 20px 30px;box-sizing:border-box;font-size:13px;line-height:1.5;border-right:1px solid #24313b}
+  h1{font-size:19px;margin:0 0 2px}
+  .sub{color:#8fa3b1;margin:0 0 10px}
+  h2{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#7fb4d6;margin:18px 0 6px}
+  table{width:100%;border-collapse:collapse}
+  td{padding:2px 0} td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  tr.tot td{border-top:1px solid #33444f;font-weight:700;padding-top:4px}
+  .big{font-size:22px;font-weight:800;color:#5fd38d}
+  button{background:#2b7de9;color:#fff;border:0;border-radius:6px;padding:8px 12px;margin:4px 6px 0 0;cursor:pointer;font-size:13px}
+  button.alt{background:#2a3742}
+  ol,ul{padding-left:18px;margin:0} li{margin-bottom:5px}
+  b{color:#fff}
+  .warn{color:#f3c66b}
+  #c{position:absolute;left:360px;top:0}
+  #hint{position:absolute;right:14px;bottom:10px;color:#6d8291;font-size:12px}
+</style>
+</head>
+<body>
+<div id="panel">
+  <h1>Twin-Tower Cascade</h1>
+  <p class="sub">10 layers · 2 interlocked cup columns · water zig-zags left ↔ right</p>
+  <button id="play">▶ Play flow</button><button id="reset" class="alt">Reset</button><button id="lbl" class="alt">Labels</button>
+
+  <h2>Score target</h2>
+  <table>
+    <tr><td>10 beads × Layer 9 (900 pts)</td><td>9,000</td></tr>
+    <tr><td>Material cost</td><td>− 640</td></tr>
+    <tr class="tot"><td>Max possible score</td><td class="big">8,360</td></tr>
+  </table>
+
+  <h2>Materials (the only things used)</h2>
+  <table>
+    <tr><td>Small cups (9 oz) × 10</td><td>500</td></tr>
+    <tr><td>Popsicle sticks × 4</td><td>40</td></tr>
+    <tr><td>Masking tape × 1 roll</td><td>100</td></tr>
+    <tr><td>Large cups × 0 · Foil × 0</td><td>0</td></tr>
+    <tr class="tot"><td>Total material cost (A)</td><td>640</td></tr>
+  </table>
+
+  <h2>The trick</h2>
+  <p>Cutting is not pro-rated, so every cup is used <b>twice</b>: the short bottom becomes a <b>tray</b>, the leftover top ring becomes a <b>spacer</b> and a <b>spout</b> (yellow). Supports cost 0 extra points.</p>
+  <p>Each extra layer is worth up to +1,000 pts but costs only one 50-pt cup, so always build the full 10 layers.</p>
+
+  <h2>Key dimensions</h2>
+  <ul>
+    <li><b>Trays (L0–L8):</b> cut cups to <b>1.7 cm</b> tall.</li>
+    <li><b>Notch:</b> 2.5 cm wide, cut down to <b>1.1 cm</b> above the floor. The tray holds 1.1 cm of water, which passes Rule 3 (≥ 1 cm).</li>
+    <li><b>Step drop:</b> 2.2 cm per layer. Each tray bottom sits 0.5 cm above the lower tray's rim (Rule 4).</li>
+    <li><b>Bottom cup (L9):</b> cut to 4 cm. Poke 6–8 holes of about 4 mm at 2.2 cm height. Water drains out, but 12 mm beads stay inside.</li>
+    <li><b>Spacers:</b> 2.7 cm rings with a ~4.5 cm window facing the other column, so the spout can reach in.</li>
+    <li><b>L8 pedestal:</b> 4.5 cm ring, no window.</li>
+    <li><b>Columns:</b> 6.4 cm center to center. Total height is about 24 cm.</li>
+  </ul>
+
+  <h2>Build order</h2>
+  <ol>
+    <li>Measure your real cups and scale the numbers to them. Keep the 1.1 cm notch and the 0.5 cm clearance.</li>
+    <li>Cut 9 cups at 1.7 cm and 1 cup at 4 cm. Keep every offcut ring.</li>
+    <li>Cut the notches. Cut 9 spout tabs (2.4 × 2.2 cm) from the offcuts and tape one under each notch so it tilts down about 10°.</li>
+    <li>Right column: L9, then a spacer, L7, spacer, L5, spacer, L3, spacer, L1.</li>
+    <li>Left column: pedestal, L8, then a spacer, L6, spacer, L4, spacer, L2, spacer, L0.</li>
+    <li>Turn the notches so each spout hangs over the center of the next tray. Tape every joint on the outside.</li>
+    <li>Tape 4 sticks across both columns, front and back, at about 9 cm and 17 cm. This locks the two columns together.</li>
+    <li>Do a test run with water and no beads. Fix leaks with tape above the waterline.</li>
+  </ol>
+
+  <h2>Pour plan</h2>
+  <ul>
+    <li>About 300 mL stays trapped in the trays. That leaves about 700 mL to carry the beads.</li>
+    <li>Pour about 100 mL slowly so the beads lift off the floor. Then pour a steady, medium stream on the side of L0 away from the notch.</li>
+    <li>You don't have to empty the bottle. Stop once the beads reach L9.</li>
+  </ul>
+
+  <h2>Physics to cite</h2>
+  <ul>
+    <li><b>Gravitational PE:</b> mgh becomes kinetic energy at each 2.2 cm drop.</li>
+    <li><b>Buoyancy:</b> beads float, so they ride the surface current out of the notch.</li>
+    <li><b>Friction:</b> the smooth plastic spout means a low μ and no jams.</li>
+    <li><b>Viscosity and flow:</b> a narrow notch speeds the water up and pulls the beads along.</li>
+  </ul>
+
+  <h2 class="warn">Risks</h2>
+  <ul class="warn">
+    <li>Test that your beads float before build day.</li>
+    <li>Masking tape loses grip when wet. Keep it outside and above the water.</li>
+    <li>Plastic cups beat paper cups, because paper softens.</li>
+  </ul>
+</div>
+<canvas id="c"></canvas>
+<div id="hint">drag = rotate · scroll = zoom · right-drag = pan</div>
+
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const PANEL = 360;
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(devicePixelRatio);
+renderer.shadowMap.enabled = true;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0f1418);
+const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 500);
+camera.position.set(30, 24, 36);
+const controls = new OrbitControls(camera, canvas);
+controls.target.set(0, 11, 0);
+controls.enableDamping = true;
+
+scene.add(new THREE.HemisphereLight(0xdfefff, 0x334455, 1.1));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6);
+sun.position.set(20, 40, 25); sun.castShadow = true;
+sun.shadow.camera.left = sun.shadow.camera.bottom = -25;
+sun.shadow.camera.right = sun.shadow.camera.top = 25;
+scene.add(sun);
+
+// Units: cm. Table + catch basin (free tool)
+const table = new THREE.Mesh(new THREE.PlaneGeometry(90, 70), new THREE.MeshStandardMaterial({ color: 0x5a4636, roughness: .9 }));
+table.rotation.x = -Math.PI / 2; table.position.y = -0.31; table.receiveShadow = true; scene.add(table);
+const basinMat = new THREE.MeshStandardMaterial({ color: 0x9aa7b0, roughness: .6 });
+const basinFloor = new THREE.Mesh(new THREE.BoxGeometry(34, .3, 24), basinMat);
+basinFloor.position.y = -0.15; basinFloor.receiveShadow = true; scene.add(basinFloor);
+for (const [w, d, x, z] of [[34, .3, 0, 12], [34, .3, 0, -12], [.3, 24, 17, 0], [.3, 24, -17, 0]]) {
+  const wall = new THREE.Mesh(new THREE.BoxGeometry(w, 3, d), basinMat);
+  wall.position.set(x, 1.5, z); scene.add(wall);
+}
+
+// Small 9 oz cup: bottom radius 2.75, top radius 3.75, height 9.5
+const R0 = 2.75, r = y => R0 + y / 9.5;
+const B = 1.7, N = 1.1, DROP = 2.2, CX = 3.2, NOTCH = 0.9, WINDOW = 1.6, HOLE_Y = 2.2;
+const cupMat = new THREE.MeshStandardMaterial({ color: 0xf2f6f9, transparent: true, opacity: .55, roughness: .25, side: THREE.DoubleSide });
+const ringMat = new THREE.MeshStandardMaterial({ color: 0xd5e2ec, transparent: true, opacity: .45, roughness: .3, side: THREE.DoubleSide });
+const waterMat = new THREE.MeshStandardMaterial({ color: 0x3fa9f5, transparent: true, opacity: .6, roughness: .1 });
+const tapeMat = new THREE.MeshStandardMaterial({ color: 0xd9c49a, roughness: .95, side: THREE.DoubleSide });
+const spoutMat = new THREE.MeshStandardMaterial({ color: 0xffc857, roughness: .4, side: THREE.DoubleSide });
+const stickMat = new THREE.MeshStandardMaterial({ color: 0xe2c08d, roughness: .8 });
+
+const layers = [];
+for (let k = 0; k < 10; k++) {
+  const right = k % 2 === 1;
+  layers.push({
+    k, x: right ? CX : -CX, dir: right ? -1 : 1, // dir = toward the other column
+    base: k === 9 ? 0 : 4.5 + (8 - k) * DROP,
+    h: k === 9 ? 4 : B,
+    waterH: k === 9 ? HOLE_Y : N,
+  });
+}
+const angleOf = dir => dir > 0 ? Math.PI / 2 : 3 * Math.PI / 2; // Three's lathe/cylinder: x = r sin θ
+
+const waters = [];
+for (const L of layers) {
+  const g = new THREE.Group(); g.position.set(L.x, L.base, 0); scene.add(g);
+  const a = angleOf(L.dir);
+  const lowTop = L.k === 9 ? L.h : N;
+  const low = new THREE.Mesh(new THREE.LatheGeometry([new THREE.Vector2(0, 0), new THREE.Vector2(R0, 0), new THREE.Vector2(r(lowTop), lowTop)], 48), cupMat);
+  low.castShadow = true; g.add(low);
+  if (L.k !== 9) {
+    // notched upper wall
+    g.add(new THREE.Mesh(new THREE.LatheGeometry([new THREE.Vector2(r(N), N), new THREE.Vector2(r(B), B)], 48, a + NOTCH / 2, 2 * Math.PI - NOTCH), cupMat));
+    // spout tab cut from offcut, tilted down toward next tray
+    const sp = new THREE.Mesh(new THREE.BoxGeometry(2.2, .05, 2.4), spoutMat);
+    sp.position.set(L.dir * (r(N) + 0.95), N - 0.15, 0);
+    sp.rotation.z = -L.dir * 0.18;
+    g.add(sp);
+  } else {
+    // drain holes ~4 mm: water out, beads stay
+    for (let i = 0; i < 8; i++) {
+      const t = i / 8 * Math.PI * 2;
+      const hole = new THREE.Mesh(new THREE.CircleGeometry(0.22, 16), new THREE.MeshBasicMaterial({ color: 0x111111, side: THREE.DoubleSide }));
+      hole.position.set(Math.sin(t) * (r(HOLE_Y) + .02), HOLE_Y, Math.cos(t) * (r(HOLE_Y) + .02));
+      hole.lookAt(hole.position.x * 2, HOLE_Y, hole.position.z * 2);
+      g.add(hole);
+    }
+  }
+  // water, anchored at the bottom so it can "fill" by scaling
+  const wg = new THREE.CylinderGeometry(r(L.waterH) - .04, R0 - .04, L.waterH - .04, 40);
+  wg.translate(0, (L.waterH - .04) / 2 + .02, 0);
+  const w = new THREE.Mesh(wg, waterMat); g.add(w); waters.push(w);
+}
+
+// spacers (offcut rings) + tape bands
+function ring(x, y0, y1, dir, windowed, mat, rad) {
+  const h = y1 - y0, a = angleOf(dir);
+  const geo = windowed
+    ? new THREE.CylinderGeometry(rad, rad, h, 48, 1, true, a + WINDOW / 2, 2 * Math.PI - WINDOW)
+    : new THREE.CylinderGeometry(rad, rad, h, 48, 1, true);
+  const m = new THREE.Mesh(geo, mat); m.position.set(x, y0 + h / 2, 0); m.castShadow = true; scene.add(m);
+}
+ring(-CX, 0, layers[8].base, 1, false, ringMat, 2.85); // L8 pedestal
+ring(-CX, layers[8].base - .3, layers[8].base + .3, 1, false, tapeMat, 2.92);
+for (let k = 0; k <= 7; k++) {
+  const below = layers[k + 2], L = layers[k];
+  const y0 = below.base + below.h, y1 = L.base;
+  ring(L.x, y0, y1, L.dir, true, ringMat, 2.9);
+  ring(L.x, y0 - .3, y0 + .3, L.dir, true, tapeMat, 2.96);
+  ring(L.x, y1 - .3, y1 + .3, L.dir, true, tapeMat, 2.96);
+}
+
+// 4 popsicle sticks tying the columns together
+for (const y of [9, 17]) for (const z of [3.1, -3.1]) {
+  const s = new THREE.Mesh(new THREE.BoxGeometry(11.4, 1, .2), stickMat);
+  s.position.set(0, y, z); s.castShadow = true; scene.add(s);
+}
+
+// labels
+const labels = [];
+for (const L of layers) {
+  const cv = document.createElement('canvas'); cv.width = 160; cv.height = 64;
+  const c = cv.getContext('2d');
+  c.fillStyle = 'rgba(20,27,33,.85)'; c.fillRect(0, 0, 160, 64);
+  c.fillStyle = '#fff'; c.font = 'bold 30px system-ui'; c.textAlign = 'center'; c.textBaseline = 'middle';
+  c.fillText(`L${L.k} · ${L.k * 100}`, 80, 33);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), depthTest: false }));
+  sp.scale.set(3.4, 1.36, 1); sp.position.set(L.x - L.dir * 5.6, L.base + 1, 0);
+  scene.add(sp); labels.push(sp);
+}
+document.getElementById('lbl').onclick = () => labels.forEach(l => l.visible = !l.visible);
+
+// beads
+const BR = 0.6;
+const beadColors = [0xff4d6d, 0xffb703, 0x8ac926, 0x1982c4, 0x6a4c93, 0xff7f11, 0x06d6a0, 0xef476f, 0x118ab2, 0xf15bb5];
+const beads = beadColors.map(col => {
+  const m = new THREE.Mesh(new THREE.SphereGeometry(BR, 20, 14), new THREE.MeshStandardMaterial({ color: col, roughness: .35 }));
+  m.castShadow = true; scene.add(m); return m;
+});
+function restPos(i, L, floating) {
+  const rr = 1.9 * Math.sqrt((i + .5) / 10), ang = i * 2.39996;
+  const y = floating ? L.base + L.waterH + 0.15 : L.base + BR;
+  return new THREE.Vector3(L.x + Math.sin(ang) * rr, y, Math.cos(ang) * rr);
+}
+const notchPos = L => new THREE.Vector3(L.x + L.dir * (r(N) + 0.6), L.base + N + 0.3, 0);
+
+// pour stream
+const stream = new THREE.Mesh(new THREE.CylinderGeometry(.3, .3, 1, 12), waterMat);
+const L0 = layers[0], streamX = L0.x - 1.2, streamTop = 38;
+stream.position.set(streamX, (streamTop + L0.base + .5) / 2, -0.8);
+stream.scale.y = streamTop - L0.base - .5;
+scene.add(stream);
+
+const STEP = 0.55, GAPT = 0.42, START = 1.4;
+const END = START + 9 * GAPT + 9 * STEP + 1.5;
+let t = -1;
+const ease = f => f * f * (3 - 2 * f);
+function update() {
+  stream.visible = t >= 0 && t < END;
+  waters.forEach((w, k) => {
+    const f = t < 0 ? 0 : Math.min(1, Math.max(0, (t - k * 0.45) / 0.6));
+    w.visible = f > 0; w.scale.y = Math.max(f, .001);
+  });
+  beads.forEach((b, i) => {
+    if (t < 0) { b.position.copy(restPos(i, layers[0], false)); return; }
+    const p = (t - START - i * GAPT) / STEP;
+    if (p <= 0) { b.position.copy(restPos(i, layers[0], t > 0.6)); return; }
+    const k = Math.floor(p), f = p - k;
+    if (k >= 9) { b.position.copy(restPos(i, layers[9], true)); return; }
+    const A = restPos(i, layers[k], true), M = notchPos(layers[k]), Z = restPos(i, layers[k + 1], true);
+    if (f < 0.5) b.position.lerpVectors(A, M, ease(f * 2));
+    else {
+      const g = ease((f - .5) * 2);
+      b.position.lerpVectors(M, Z, g);
+      b.position.y += Math.sin(g * Math.PI) * 0.8;
+    }
+  });
+}
+document.getElementById('play').onclick = () => { t = 0; };
+document.getElementById('reset').onclick = () => { t = -1; update(); };
+
+function resize() {
+  const w = innerWidth - PANEL, h = innerHeight;
+  renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+
+let last = performance.now();
+renderer.setAnimationLoop(now => {
+  const dt = (now - last) / 1000; last = now;
+  if (t >= 0 && t < END + 1) t += dt;
+  update(); controls.update(); renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>
